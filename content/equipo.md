@@ -27,7 +27,7 @@ información relativa a ambos mundos en castellano.
     </div>
     <div class="social-profiles">
         <a href="https://www.natx.cat"><i class="fas fa-globe"></i></a>
-        <a href="https://twitter.com/ifosch"><i class="fab fa-twitter"></i></a>
+        <a href="https://x.com/ifosch"><i class="fab fa-x-twitter"></i></a>
         <a href="https://github.com/ifosch"><i class="fab fa-github"></i></a>
         <a href="https://linkedin.com/in/ifosch"><i class="fab fa-linkedin"></i></a>
     </div>
@@ -50,7 +50,7 @@ información relativa a ambos mundos en castellano.
     </div>
     <div class="social-profiles">
         <a href="https://jare.es"><i class="fas fa-globe"></i></a>
-        <a href="https://twitter.com/xarellano"><i class="fab fa-twitter"></i></a>
+        <a href="https://x.com/xarellano"><i class="fab fa-x-twitter"></i></a>
         <a href="https://github.com/jare"><i class="fab fa-github"></i></a>
         <a href="https://linkedin.com/in/xarellano"><i class="fab fa-linkedin"></i></a>
     </div>
@@ -75,7 +75,7 @@ información relativa a ambos mundos en castellano.
     </div>
     <div class="social-profiles">
         <a href="https://edubxb.net"><i class="fas fa-globe"></i></a>
-        <a href="https://twitter.com/edu2b"><i class="fab fa-twitter"></i></a>
+        <a href="https://x.com/edu2b"><i class="fab fa-x-twitter"></i></a>
         <a href="https://github.com/edubxb"><i class="fab fa-github"></i></a>
         <a href="https://linkedin.com/in/edubxb"><i class="fab fa-linkedin"></i></a>
     </div>
@@ -99,7 +99,7 @@ información relativa a ambos mundos en castellano.
       </div>
     </div>
     <div class="social-profiles">
-        <a href="https://twitter.com/david_acacio"><i class="fab fa-twitter"></i></a>
+        <a href="https://x.com/david_acacio"><i class="fab fa-x-twitter"></i></a>
         <a href="https://github.com/dacacioa"><i class="fab fa-github"></i></a>
         <a href="https://linkedin.com/in/davidacacio"><i class="fab fa-linkedin"></i></a>
     </div>
@@ -124,7 +124,7 @@ información relativa a ambos mundos en castellano.
     </div>
     <div class="social-profiles">
         <a href="https://davidpoblador.com"><i class="fas fa-globe"></i></a>
-        <a href="https://twitter.com/davidpoblador"><i class="fab fa-twitter"></i></a>
+        <a href="https://x.com/davidpoblador"><i class="fab fa-x-twitter"></i></a>
         <a href="https://github.com/davidpoblador"><i class="fab fa-github"></i></a>
         <a href="https://linkedin.com/in/davidpoblador"><i class="fab fa-linkedin"></i></a>
     </div>
@@ -133,4 +133,4 @@ información relativa a ambos mundos en castellano.
 
 Antiguos miembros del equipo:
 
-  - Daniel Aresté (<a href="https://twitter.com/dareste">Twitter</a>, <a href="https://github.com/dareste">GitHub</a>, <a href="https://linkedin.com/in/dareste">LinkedIn</a>)
+  - Daniel Aresté (<a href="https://x.com/dareste">Twitter</a>, <a href="https://github.com/dareste">GitHub</a>, <a href="https://linkedin.com/in/dareste">LinkedIn</a>)
