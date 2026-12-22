@@ -59,11 +59,12 @@ params:
   googleAnalyticsUserID: "UA-25613214-1"
 
   disqus: "edyo"
-  twitter: "entredevyops"
-  mastodon: "https://mastodon.online/@entredevyops"
-  linkedin: "company/entredevyops"
   github: "edyo"
+  linkedin: "company/entredevyops"
+  mastodon: "https://mastodon.online/@entredevyops"
   telegram: "entredevyops"
+  x: "entredevyops"
+  youtube: "entredevyops"
 
   podcast:
     audioBaseUrl: "https://podcast.edyo.es/podcast/"

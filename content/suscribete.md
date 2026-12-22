@@ -20,6 +20,10 @@ Otra opción que te ofrecemos es escucharnos en Spotify:
 
 [Entre Dev y Ops en Spotify](https://open.spotify.com/show/2DVB2I5o2KY6VyVxPRbrLX?si=YS5VrMvFSQGC5xLx2XtdxA)
 
+Si lo prefieres, también puedes escucharnos en nuestro canal de YouTube:
+
+[Canal de YouTube de Entre Dev y Ops](https://www.youtube.com/@entredevyops)
+
 Por último, tienes disponible el feed RSS de nuestra web que contiene tanto los episodios del podcast como los artículos:
 
 [Feed RSS Entre Dev y Ops](/rss.xml)
