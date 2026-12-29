@@ -133,4 +133,4 @@ información relativa a ambos mundos en castellano.
 
 Antiguos miembros del equipo:
 
-  - Daniel Aresté (<a href="https://x.com/dareste">Twitter</a>, <a href="https://github.com/dareste">GitHub</a>, <a href="https://linkedin.com/in/dareste">LinkedIn</a>)
+  - Daniel Aresté (<a href="https://x.com/dareste">X</a>, <a href="https://github.com/dareste">GitHub</a>, <a href="https://linkedin.com/in/dareste">LinkedIn</a>)
